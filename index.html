@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Singh | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: white; }
+    header { padding: 20px; text-align: center; background: #1e293b; }
+    header h1 { font-size: 2rem; }
+    nav a { margin: 0 15px; color: #38bdf8; text-decoration: none; }
+    section { padding: 50px 20px; max-width: 1000px; margin: auto; }
+    h2 { margin-bottom: 20px; color: #38bdf8; }
+    .card { background: #1e293b; padding: 20px; border-radius: 10px; margin-bottom: 15px; }
+    .skills span { display: inline-block; margin: 5px; padding: 8px 12px; background: #38bdf8; color: black; border-radius: 20px; }
+    footer { text-align: center; padding: 20px; background: #1e293b; }
+    button { padding: 10px 15px; border: none; background: #38bdf8; cursor: pointer; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Aditya Singh</h1>
+  <p>B.Tech AI Student | ML & Web Developer</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a B.Tech student (2029 graduate) with a CGPA of 7. I have strong interest in Machine Learning, Artificial Intelligence, and Web Development.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>C</span>
+    <span>C++</span>
+    <span>Machine Learning</span>
+    <span>Artificial Intelligence</span>
+    <span>Web Development</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>Dashboard Project</h3>
+    <p>Interactive dashboard for data visualization.</p>
+  </div>
+  <div class="card">
+    <h3>ML Detection System</h3>
+    <p>Machine learning based detection model.</p>
+  </div>
+  <div class="card">
+    <h3>E-commerce Website</h3>
+    <p>Full stack e-commerce platform.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: your@email.com</p>
+  <button onclick="showMessage()">Say Hi</button>
+</section>
+
+<footer>
+  <p>© 2026 Aditya Singh</p>
+</footer>
+
+<script>
+  function showMessage() {
+    alert("Thanks for visiting my portfolio!");
+  }
+</script>
+
+</body>
+</html>
